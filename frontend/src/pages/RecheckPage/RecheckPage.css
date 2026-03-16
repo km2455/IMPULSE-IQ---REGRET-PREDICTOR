@@ -1,0 +1,46 @@
+.recheck-screen { min-height: 100vh; background: var(--bg); }
+.recheck-intro {
+  background: rgba(242,211,211,0.6);
+  border-radius: var(--radius-md);
+  padding: 1.2rem 1.5rem;
+  border-left: 4px solid var(--pastel-red);
+  margin-bottom: 1.2rem;
+  font-size: 13px;
+  color: var(--cocoa);
+  line-height: 1.7;
+}
+.ep-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
+.email-meta { margin-bottom: 0.8rem; font-size: 13px; color: var(--text); }
+.email-meta p { margin-bottom: 4px; }
+.em-key { color: var(--muted); margin-right: 6px; }
+.email-body-box {
+  background: var(--blush);
+  border-radius: var(--radius-sm);
+  border: 2px dashed var(--dusty);
+  padding: 1rem 1.2rem;
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--text);
+  font-family: var(--font-body);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.rc-heading {
+  font-family: var(--font-display);
+  font-size: 1.1rem; font-weight: 700;
+  color: var(--cocoa);
+  margin-bottom: 1rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 2px dashed var(--dusty);
+}
+.rc-sub { font-size: 13px; color: var(--muted); margin-bottom: 1rem; }
+.sent-banner {
+  background: rgba(107,143,94,0.15);
+  color: var(--cocoa);
+  border: 2px solid #6B8F5E;
+  border-radius: var(--radius-pill);
+  padding: 1rem;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+}

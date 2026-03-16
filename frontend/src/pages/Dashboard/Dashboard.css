@@ -1,0 +1,16 @@
+.dash-screen { min-height: 100vh; background: var(--bg); }
+.dash-body { max-width: 900px; margin: 0 auto; padding: 2rem; }
+.welcome-bar { margin-bottom: 2rem; }
+.welcome-bar h2 {
+  font-family: var(--font-display);
+  font-size: 2.1rem;
+  font-weight: 900;
+  color: var(--cocoa);
+}
+.welcome-bar p { font-size: 14px; color: var(--muted); margin-top: 4px; }
+.stats-row { display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.menu-grid  { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+@media (max-width: 600px) {
+  .stats-row { grid-template-columns: 1fr 1fr; }
+  .menu-grid  { grid-template-columns: 1fr; }
+}

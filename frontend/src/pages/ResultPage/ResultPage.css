@@ -1,0 +1,39 @@
+.result-screen { min-height: 100vh; background: var(--bg); }
+.result-hero { text-align: center; margin-bottom: 1.2rem; }
+.risk-badge {
+  display: inline-block;
+  padding: 6px 20px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  border: 2px solid;
+}
+.risk-high { background: rgba(230,126,127,0.15); color: #C0392B; border-color: #C0392B; }
+.risk-med  { background: rgba(237,176,177,0.25); color: var(--cocoa); border-color: var(--dusty); }
+.risk-low  { background: rgba(107,143,94,0.12);  color: #4a7a30; border-color: #6B8F5E; }
+.risk-score {
+  font-family: var(--font-display);
+  font-size: 5rem;
+  font-weight: 900;
+  color: var(--pastel-red);
+  line-height: 1;
+  text-shadow: 4px 4px 0 var(--dusty);
+}
+.risk-label { font-size: 13px; color: var(--muted); margin-top: 8px; }
+.result-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.2rem; }
+.r-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 4px; }
+.r-val { font-size: 15px; font-weight: 600; color: var(--cocoa); }
+.advice-card { margin-bottom: 1.5rem; }
+.card-heading {
+  font-family: var(--font-display);
+  font-size: 1.1rem; font-weight: 700;
+  color: var(--cocoa);
+  margin-bottom: 1rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 2px dashed var(--dusty);
+}
+.advice-text { font-size: 14px; line-height: 1.8; color: var(--muted); }
+.result-actions { display: flex; flex-direction: column; }

@@ -1,0 +1,22 @@
+.stat-card {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  padding: 1.2rem;
+  border: 2px solid var(--dusty);
+  box-shadow: 4px 4px 0px var(--dusty);
+}
+.stat-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.stat-val {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--pastel-red);
+  line-height: 1.1;
+}
+.stat-sub { font-size: 12px; color: var(--muted); margin-top: 4px; }

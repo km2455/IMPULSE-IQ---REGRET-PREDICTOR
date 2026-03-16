@@ -1,0 +1,10 @@
+.predict-screen { min-height: 100vh; background: var(--bg); }
+.card-heading {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--cocoa);
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 2px dashed var(--dusty);
+}
